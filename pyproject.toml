@@ -1,0 +1,10 @@
+[project]
+name = "academy-max-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "maxapi[webhook]>=0.9.7",
+    "pydantic-settings>=2.12.0",
+]
