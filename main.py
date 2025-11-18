@@ -17,6 +17,10 @@ async def main():
 
     @dp.bot_started()
     async def bot_started(event: BotStarted):
+        
+        if (event.user.is_bot):
+            return
+        
         await event.bot.send_message(  # type: ignore
             chat_id=event.chat_id,
             text=f'Добрый день, {event.user.first_name} {event.user.last_name}!\n \nЯ официальный бот Академии ФСИН России. \nСоздан сотрудниками информационно-технического отдела. \n\nДля начала работы нажмите /start'

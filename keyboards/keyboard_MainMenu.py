@@ -37,11 +37,6 @@ def get_main_menu_buttons():
 
 @router.message_created(F.message.body.text.contains('главное меню'))
 async def start2(event: MessageCreated):
-    # await event.message.reply(
-    #     text='Главное меню\n\nВыберите действие:',
-    #     attachments=[
-    #         ButtonsPayload(buttons=get_main_menu_buttons()).pack()
-    #     ])
     await event.message.answer(
         text='Главное меню\n\nВыберите действие:',
         attachments=[

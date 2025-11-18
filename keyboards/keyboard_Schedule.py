@@ -45,6 +45,8 @@ async def schedule_message_callback(callback: MessageCallback):
         ])
 
 
+
+
 # @router.message_callback()
 # async def message_callback(callback: MessageCallback):
 #     await callback.message.answer('Вы нажали на Callback!')
